@@ -1,0 +1,10 @@
+<div v-show="show" class="modal-backdrop" @click.self="close">
+    <div class="modal-content fade-in">
+        <div class="modal-header">
+            <h3 class="modal-title">{{ title }}</h3>
+        </div>
+        <div class="modal-body">
+            <slot name="body"></slot>
+        </div>
+    </div>
+</div>

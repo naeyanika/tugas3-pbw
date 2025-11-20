@@ -1,0 +1,5 @@
+<span class="status-badge" :class="badgeClass" @mouseover="showTooltip = true" @mouseleave="showTooltip = false">
+    <span class="status-icon">{{ badgeIcon }}</span>
+    <span>{{ badgeText }}</span>
+    <span v-show="showTooltip && catatan" class="tooltip" v-html="catatan"></span>
+</span>
